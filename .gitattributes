@@ -1,0 +1,4 @@
+* text=auto eol=lf
+text/ja.txt -text
+text/kugiri.txt -text
+*.ttf binary

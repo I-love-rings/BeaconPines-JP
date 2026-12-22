@@ -1,0 +1,29 @@
+#pragma code_page(65001)
+#include <windows.h>
+LANGUAGE 0x11, 0x01
+1 VERSIONINFO
+FILEVERSION 1,0,0,0
+PRODUCTVERSION 1,0,0,0
+FILEFLAGSMASK 0x3f
+FILEOS 0x40004
+FILETYPE 2
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "041104b0"
+    BEGIN
+      VALUE "CompanyName", "I-love-rings"
+      VALUE "FileDescription", "Beacon Pines 非公式日本語化パッチ"
+      VALUE "FileVersion", "1.0.0.0"
+      VALUE "InternalName", "BeaconPinesJP"
+      VALUE "LegalCopyright", "Translation and code: I-love-rings / Font: Zen Maru Gothic (C) 2021 The Zen Maru Gothic Project Authors"
+      VALUE "OriginalFilename", "version.dll"
+      VALUE "ProductName", "Beacon Pines 日本語化パッチ"
+      VALUE "ProductVersion", "1.0.0.0"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x411, 1200
+  END
+END
